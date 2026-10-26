@@ -13,4 +13,7 @@ First, a list of the current pc:
  2-Node1(Coding Agent)
    2.1-CPU:Intel Core i7-3770K 4 nuclei - 8 threads base frequency 3.5Ghz - max boost of 3.9Ghz clockspeed
    2.2-RAM:24GB DDR3 2666/Mts.
-   2.3-OS
+   2.3-OS Disk:Kingston 118GB ssd
+   2.4-Secondary Disc:128GB ssd
+   2.5-Secondary Disk(1):WD 1tb HDD
+   2.6-Secondary Disk(2)
